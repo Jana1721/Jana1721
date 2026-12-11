@@ -1,24 +1,20 @@
 
-<!-- ========================================== -->
-<!--          JANA - GITHUB PROFILE             -->
-<!-- ========================================== -->
-
 <div align="center">
 
 # 👋 Hi, I'm Jana!
 
-### 💻 Aspiring Software Developer | Java Developer | ServiceNow Certified Professional
+### 💻 Computer Science Engineering Student | Aspiring Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Java+%7C+ServiceNow+%7C+Python;Building+Practical+Software+Solutions;Exploring+AI+and+Modern+Technologies" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Java+Developer+in+Progress;ServiceNow+CSA+%7C+CAD+Certified;Building+Practical+Software+Solutions;Exploring+AI+and+Enterprise+Technologies" />
 
-<p>
-  <a href="https://github.com/Jana1721">
-    <img src="https://img.shields.io/github/followers/Jana1721?label=Followers&style=for-the-badge&color=blue" />
-  </a>
-  <a href="https://github.com/Jana1721?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Repositories-Explore-blue?style=for-the-badge&logo=github" />
-  </a>
-</p>
+<br/>
+
+<a href="https://www.linkedin.com/in/jana1721">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://github.com/Jana1721">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
@@ -28,92 +24,81 @@
 
 - 🎓 Computer Science Engineering student at Karpagam College of Engineering.
 - 💻 Interested in Software Development and Enterprise Technologies.
-- ☕ Currently strengthening my Java programming and DSA skills.
+- ☕ Developing programming skills in Java.
 - ☁️ ServiceNow Certified System Administrator (CSA).
 - 🛠️ ServiceNow Certified Application Developer (CAD).
-- 🤖 Interested in Artificial Intelligence and practical application development.
-- 🌱 Always learning, building, and improving my technical skills.
+- 🤖 Interested in AI-powered applications and real-world problem solving.
+- 🌱 Continuously learning and improving my technical skills.
 
 ---
 
 ## 🧰 Technical Skills
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,html,css" />
+### 💻 Programming Languages & Web Technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,html,css" />
 </p>
 
-### Platforms & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=servicenow,git,github,vscode,eclipse" />
+### ⚙️ Platforms & Development Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=github,eclipse,vscode" />
 </p>
 
-### Areas of Interest
-
-- Java Programming
-- Object-Oriented Programming
-- Data Structures and Algorithms
-- ServiceNow Application Development
+- ServiceNow Platform
+- Application Development
+- Platform Administration
 - IT Service Management (ITSM)
-- Artificial Intelligence Integration
-- REST API Integration
 
 ---
 
 ## 🏆 Certifications
 
 <p>
-  <img src="https://img.shields.io/badge/ServiceNow-Certified%20System%20Administrator-00A5E5?style=for-the-badge&logo=servicenow&logoColor=white" />
+<img src="https://img.shields.io/badge/ServiceNow-Certified%20System%20Administrator-00A5E5?style=for-the-badge&logo=servicenow&logoColor=white" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/ServiceNow-Certified%20Application%20Developer-00A5E5?style=for-the-badge&logo=servicenow&logoColor=white" />
+<img src="https://img.shields.io/badge/ServiceNow-Certified%20Application%20Developer-00A5E5?style=for-the-badge&logo=servicenow&logoColor=white" />
 </p>
 
 ---
 
 ## 💡 Featured Projects
 
-### 1. 🤖 Skillmatch AI
+### 🤖 1. SkillMatch AI
 
-AI-powered career preparation and job-matching platform.
+An AI-powered career preparation and job-matching platform designed to help candidates improve their interview readiness.
 
-- Job description analysis through text input.
-- AI-powered mock interview experience.
-- Text-to-speech functionality.
-- GitHub profile and link verification.
-- Skill gap analysis and personalized insights.
-- Dashboard for interview and skill tracking.
+- Job Description analysis and skill gap identification.
+- AI-powered realistic mock interview experience.
+- Text-to-Speech functionality.
+- GitHub profile and repository link verification.
+- Dashboard for tracking interview performance and skills.
+- AI-driven feedback and personalized insights.
 
-### 2. 🍽️ Campus Dining Management System
+### 🎫 2. Smart IT Service Desk
 
-A ServiceNow-based campus food ordering and management solution.
+A ServiceNow-based application designed to streamline IT support and incident management.
+
+- Incident creation and tracking.
+- Automated ticket assignment and management.
+- Business Rules and Client Scripts.
+- Role-based access control.
+- Service request and issue management.
+- Improved IT support workflow and resolution tracking.
+
+### 🍽️ 3. Campus Dining Management System
+
+A ServiceNow-based campus food ordering and management solution designed to reduce waiting time in college dining halls.
 
 - Online food ordering and pickup slot booking.
-- Menu and order management.
+- Digital menu and order management.
 - Real-time order status tracking.
 - Role-based access control.
 - Kitchen and manager dashboards.
-- Automated notifications using ServiceNow.
-
-### 3. 🎓 Student Issue Management System
-
-A ServiceNow application for managing and tracking student issues.
-
-- Student issue submission and tracking.
-- Business Rules and Client Scripts.
-- UI Policies for dynamic form behavior.
-- Role-based access management.
-- Automated issue management workflow.
-
-### 4. 👁️ Gaze Tracking Attention System
-
-A Python-based computer vision project.
-
-- Eye and gaze tracking using OpenCV.
-- Facial landmark detection.
-- Attention monitoring.
-- Real-time visual analysis.
+- Automated notifications for order updates.
 
 ---
 
@@ -121,7 +106,7 @@ A Python-based computer vision project.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jana1721&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jana1721&show_icons=true&theme=tokyonight&hide_border=true" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jana1721&layout=compact&theme=tokyonight&hide_border=true" />
 
@@ -131,7 +116,7 @@ A Python-based computer vision project.
 
 ---
 
-## 🐍 Contribution Activity
+## 🐍 GitHub Contribution Activity
 
 <div align="center">
 
@@ -143,65 +128,31 @@ A Python-based computer vision project.
 
 ## 🎯 Current Goals
 
-- 📚 Master Java and Object-Oriented Programming.
-- 🧠 Improve problem-solving and DSA skills.
-- 💻 Build real-world software applications.
-- ☁️ Explore advanced ServiceNow development.
-- 🤖 Develop AI-powered applications.
-- 🚀 Grow as a professional software developer.
+- 📚 Strengthening Java and Object-Oriented Programming.
+- 🧠 Improving problem-solving and Data Structures & Algorithms.
+- 💻 Building practical software applications.
+- ☁️ Exploring advanced ServiceNow development.
+- 🤖 Learning to build AI-powered solutions.
+- 🚀 Growing as a professional software developer.
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/jana1721">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="https://github.com/Jana1721">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
 </a>
 
-</div>
+<br/><br/>
 
----
+### 💬 "Learning every day. Building something better every time."
 
-<div align="center">
-
-### 💬 "Consistency is the key to turning learning into achievement."
-
-⭐ Thanks for visiting my profile! Let's connect and grow together.
+⭐ Thanks for visiting my GitHub profile!
 
 </div>
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: Jana1721
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Deploy to Output Branch
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          publish_branch: output
-          force_orphan: true
