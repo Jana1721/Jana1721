@@ -1,130 +1,207 @@
-# 👋 Hey, I'm Jana!
 
-<h3 align="center">ServiceNow Developer | CSA & CAD Certified</h3>
+<!-- ========================================== -->
+<!--          JANA - GITHUB PROFILE             -->
+<!-- ========================================== -->
 
-<p align="center">
-  <img src="https://github.com/Jana1721.png" width="140" style="border-radius:50%;" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=BB9AF7&center=true&vCenter=true&width=600&lines=ServiceNow+Developer;CSA+%26+CAD+Certified;Building+Real-World+Applications;Always+Learning+and+Growing" />
-</p>
+# 👋 Hi, I'm Jana!
 
-<p align="center">
-  <a href="https://github.com/Jana1721">
-    <img src="https://img.shields.io/badge/GitHub-Jana1721-24283b?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://linkedin.com/in/jana1721">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
+### 💻 Aspiring Software Developer | Java Developer | ServiceNow Certified Professional
 
----
-
-## 👨‍💻 About Me
-
-I'm a Computer Science Engineering student passionate about ServiceNow development, IT Service Management, and building practical technology solutions.
-
-- 🎓 B.E. Computer Science Engineering
-- 🏅 ServiceNow Certified System Administrator (CSA)
-- 🏅 ServiceNow Certified Application Developer (CAD)
-- 💻 Interested in ServiceNow Development and IT Support
-- 🌱 Improving my Java and problem-solving skills
-- 🚀 Passionate about developing real-world applications
-
----
-
-## 🛠️ Technical Skills
-
-**ServiceNow**
-- ServiceNow Platform Administration
-- Custom Application Development
-- Business Rules
-- Client Scripts
-- UI Policies
-- ACLs and Access Control
-- Flow Designer
-- Forms, Tables and Reports
-- Notifications
-- Service Portal
-
-**Programming & Tools**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Java+%7C+ServiceNow+%7C+Python;Building+Practical+Software+Solutions;Exploring+AI+and+Modern+Technologies" alt="Typing SVG" />
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <a href="https://github.com/Jana1721">
+    <img src="https://img.shields.io/github/followers/Jana1721?label=Followers&style=for-the-badge&color=blue" />
+  </a>
+  <a href="https://github.com/Jana1721?tab=repositories">
+    <img src="https://img.shields.io/badge/Public%20Repositories-Explore-blue?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+</div>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Computer Science Engineering student at Karpagam College of Engineering.
+- 💻 Interested in Software Development and Enterprise Technologies.
+- ☕ Currently strengthening my Java programming and DSA skills.
+- ☁️ ServiceNow Certified System Administrator (CSA).
+- 🛠️ ServiceNow Certified Application Developer (CAD).
+- 🤖 Interested in Artificial Intelligence and practical application development.
+- 🌱 Always learning, building, and improving my technical skills.
+
+---
+
+## 🧰 Technical Skills
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,html,css" />
+</p>
+
+### Platforms & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=servicenow,git,github,vscode,eclipse" />
+</p>
+
+### Areas of Interest
+
+- Java Programming
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- ServiceNow Application Development
+- IT Service Management (ITSM)
+- Artificial Intelligence Integration
+- REST API Integration
+
+---
+
+## 🏆 Certifications
+
+<p>
+  <img src="https://img.shields.io/badge/ServiceNow-Certified%20System%20Administrator-00A5E5?style=for-the-badge&logo=servicenow&logoColor=white" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/ServiceNow-Certified%20Application%20Developer-00A5E5?style=for-the-badge&logo=servicenow&logoColor=white" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 💡 Featured Projects
 
-### 1. Campus Dining Management System
+### 1. 🤖 Skillmatch AI
 
-A ServiceNow-based application that helps students order food in advance and reduces waiting time in college dining halls.
+AI-powered career preparation and job-matching platform.
 
-**Technologies:** ServiceNow, Flow Designer, Business Rules, Client Scripts, Service Portal.
+- Job description analysis through text input.
+- AI-powered mock interview experience.
+- Text-to-speech functionality.
+- GitHub profile and link verification.
+- Skill gap analysis and personalized insights.
+- Dashboard for interview and skill tracking.
 
-### 2. Student Issue Management System
+### 2. 🍽️ Campus Dining Management System
 
-A custom ServiceNow application for managing and tracking student issues efficiently.
+A ServiceNow-based campus food ordering and management solution.
 
-**Technologies:** ServiceNow, UI Policies, Client Scripts, Business Rules.
+- Online food ordering and pickup slot booking.
+- Menu and order management.
+- Real-time order status tracking.
+- Role-based access control.
+- Kitchen and manager dashboards.
+- Automated notifications using ServiceNow.
 
-### 3. Help Desk Ticket System
+### 3. 🎓 Student Issue Management System
 
-A ticket management application for handling and tracking support requests.
+A ServiceNow application for managing and tracking student issues.
 
-**Technologies:** ServiceNow, ITSM.
+- Student issue submission and tracking.
+- Business Rules and Client Scripts.
+- UI Policies for dynamic form behavior.
+- Role-based access management.
+- Automated issue management workflow.
 
-### 4. Gaze Tracking Attention System
+### 4. 👁️ Gaze Tracking Attention System
 
-A computer vision project that tracks eye movements and monitors attention.
+A Python-based computer vision project.
 
-**Technologies:** Python, OpenCV, Dlib.
-
----
-
-## 🏅 Certifications
-
-- ServiceNow Certified System Administrator (CSA)
-- ServiceNow Certified Application Developer (CAD)
+- Eye and gaze tracking using OpenCV.
+- Facial landmark detection.
+- Attention monitoring.
+- Real-time visual analysis.
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jana1721&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jana1721&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jana1721&theme=tokyonight&hide_border=true" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jana1721&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jana1721&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Jana1721&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 🌐 Portfolio
+## 🐍 Contribution Activity
 
-<p align="center">
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Visit_My_Portfolio-BB9AF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Jana1721/Jana1721/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+## 🎯 Current Goals
+
+- 📚 Master Java and Object-Oriented Programming.
+- 🧠 Improve problem-solving and DSA skills.
+- 💻 Build real-world software applications.
+- ☁️ Explore advanced ServiceNow development.
+- 🤖 Develop AI-powered applications.
+- 🚀 Grow as a professional software developer.
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/Jana1721">GitHub</a> •
-  <a href="https://linkedin.com/in/jana1721">LinkedIn</a>
-</p>
+<div align="center">
 
-<p align="center">
-  <i>"Learning every day. Building something better every day."</i>
-</p>
+<a href="https://www.linkedin.com/in/jana1721">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://github.com/Jana1721">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 "Consistency is the key to turning learning into achievement."
+
+⭐ Thanks for visiting my profile! Let's connect and grow together.
+
+</div>
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: Jana1721
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Deploy to Output Branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          force_orphan: true
